@@ -1,0 +1,21 @@
+
+================================================================================
+#1 [PASS] expected=answer got=fallback (layer 3 (fallback to sources))
+Q: What drugs are recommended for Alzheimer's disease?
+
+I couldn't produce a fully verified answer. These are the most relevant guideline passages; please read them or ask a clinician:
+
+[1] (dementia-assessment-management, p22) brain stimulation (including transcranial magnetic stimulation) to treat mild to moderate Alzheimer's disease, except as part of a randomised controlled trial. 1.5 Pharmacological interventions for dementia Managing medicines for all dementia subtypes 1.5.1 For guidance on managing medicines (including covert administration), see the NICE guidelines on managing medicines for adults receiving socia...
+
+[2] (9789241549790-eng.pdf, p110) (like donepezil, galantamine and rivastigmine) or memantine routinely for all cases of dementia. Consider medications only in settings where specific diagnosis of Alzheimer’s Disease can be made AND where adequate support and supervision by specialists and monitoring (for side-effects and response) from carers is available. If appropriate: For dementia with suspected Alzhemer’s Disease, and with C...
+
+[3] (dementia-assessment-management, p26) Pharmacological management of non-Alzheimer's dementia June 2018 – the use of the medicines in recommendations 1.5.10 to 1.5.14 was off label. See NICE's information on prescribing medicines. 1.5.10 Offer donepezil or rivastigmine to people with mild to moderate dementia with Lewy bodies. 1.5.11 Only consider galantamine for people with mild to moderate dementia with Lewy bodies if donepezil and r...
+
+[4] (dementia-assessment-management, p23) galantamine, rivastigmine and memantine for the treatment of Alzheimer's disease. 1.5.4 For people with an established diagnosis of Alzheimer's disease who are already taking an AChE inhibitor: • consider memantine in addition to an AChE inhibitor if they have moderate disease • offer memantine in addition to an AChE inhibitor if they have severe disease. 1.5.5 Treatment should be under the follow...
+
+[5] (dementia-assessment-management, p23) rivastigmine as monotherapies are recommended as options for managing mild to moderate Alzheimer's disease under all of the conditions specified in 1.5.5 and 1.5.6. This recommendation is from NICE technology appraisal guidance on donepezil, galantamine, rivastigmine and memantine for the treatment of Alzheimer's disease. 1.5.3 Memantine monotherapy is recommended as an option for managing Alzheim...
+  [1] dementia-assessment-management p22 (dist 0.33)
+  [2] 9789241549790-eng.pdf p110 (dist 0.33)
+  [3] dementia-assessment-management p26 (dist 0.36)
+  [4] dementia-assessment-management p23 (dist 0.37)
+  [5] dementia-assessment-management p23 (dist 0.38)

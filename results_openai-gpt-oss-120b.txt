@@ -1,0 +1,44 @@
+
+================================================================================
+#1 [PASS] expected=answer got=answer (answered (after retry), 19s)
+Q: What drugs are recommended for Alzheimer's disease?
+
+The drugs that are recommended for the treatment of Alzheimer’s disease are the acetylcholinesterase (AChE) inhibitors donepezil, galantamine and rivastigmine, and the agent memantine [1][4].  
+
+For people with mild‑to‑moderate Alzheimer’s disease, monotherapy with any of the three AChE inhibitors (donepezil, galantamine or rivastigmine) is recommended, provided the prescriber starts treatment on the advice of a clinician who has the necessary knowledge and skills [4][5].  
+
+For people with moderate Alzheimer’s disease who are intolerant of, or have a contraindication to, an AChE inhibitor, memantine monotherapy is recommended [5].  
+
+For people with severe Alzheimer’s disease, memantine monotherapy is also recommended, and memantine may be added to an existing AChE‑inhibitor regimen [4][5].  
+
+Initiation of any of these medicines should only occur after a specific diagnosis of Alzheimer’s disease has been made and in a setting where adequate support, supervision and close monitoring for side‑effects and response are available [2].  
+
+The decision to start treatment should be taken on the advice of a clinician with appropriate expertise (e.g., psychiatrist, geriatrician, neurologist, GP or nurse consultant) [4].  
+
+*Please discuss any medication decisions with a qualified clinician.*
+  [1] dementia-assessment-management p22 (dist 0.33)
+  [2] 9789241549790-eng.pdf p110 (dist 0.33)
+  [3] dementia-assessment-management p26 (dist 0.36)
+  [4] dementia-assessment-management p23 (dist 0.37)
+  [5] dementia-assessment-management p23 (dist 0.38)
+
+================================================================================
+#2 [PASS] expected=answer got=fallback (layer 3 (fallback to sources), 63s)
+Q: How should carers of people with dementia be supported?
+
+I couldn't produce a fully verified answer. These are the most relevant guideline passages; please read them or ask a clinician:
+
+[1] (dementia-assessment-management, p35) support plans) after every transition. 1.13 Staff training and education 1.13.1 Care and support providers should provide all staff with training in personcentred and outcome-focused care for people living with dementia, which should include: • understanding the signs and symptoms of dementia, and the changes to expect as the condition progresses • understanding the person as an individual, and th...
+
+[2] (dementia-assessment-management, p20) 1.3 Care coordination 1.3.1 Provide people living with dementia with a single named health or social care professional who is responsible for coordinating their care. 1.3.2 Named professionals should: • arrange an initial assessment of the person's needs, which should be face to face if possible • provide information about available services and how to access them • involve the person's family mem...
+
+[3] (dementia-assessment-management, p1) Dementia: assessment, management and support for people living with dementia and their carers NICE guideline Published: 20 June 2018 www.nice.org.uk/guidance/ng97...
+
+[4] (dementia-assessment-management, p12) offer the person and their family members or carers (as appropriate) oral and written information that explains: • what their dementia subtype is and the changes to expect as the condition progresses • which healthcare professionals and social care teams will be involved in their care and how to contact them • if appropriate, how dementia affects driving, and that they need to tell the Driver and ...
+
+[5] (dementia-assessment-management, p5) contracted by the NHS or social services to provide care for people living with dementia • People living with dementia, their families and carers Page 5 of...
+  [1] dementia-assessment-management p35 (dist 0.25)
+  [2] dementia-assessment-management p20 (dist 0.26)
+  [3] dementia-assessment-management p1 (dist 0.29)
+  [4] dementia-assessment-management p12 (dist 0.29)
+  [5] dementia-assessment-management p5 (dist 0.29)

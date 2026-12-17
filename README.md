@@ -72,7 +72,7 @@ See [PLAN.md](PLAN.md). Phases 1-3 (tests, hardening, evaluation) are complete. 
 
 **Yeramaneni Kedarnath Chowdary** - building safe, practical AI systems with a focus on retrieval-augmented generation, guardrails and evaluation.
 
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@kedarnath745](https://github.com/kedarnath745)
 - LinkedIn: add your link here
 
 ## License
